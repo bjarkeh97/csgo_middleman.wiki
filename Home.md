@@ -1,10 +1,11 @@
 #Welcome to the csgo_middleman wiki!
 
-#Project roadmap:
+# Project roadmap:
+
 **ToDo general**
 Think about process of a trade deal and work in steps from there
 
-##Inventory scanner
+## Inventory scanner
 Build a python script that scans a users inventory
 **Notes**
 The python script works now. So when we want to send eg 6 cases, we should check the cases image links and see if they have been send
