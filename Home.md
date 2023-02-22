@@ -3,12 +3,16 @@
 # Project roadmap:
 
 **ToDo general**
+
 Think about process of a trade deal and work in steps from there
 
 ## Inventory scanner
 Build a python script that scans a users inventory
+
 **Notes**
+
 The python script works now. So when we want to send eg 6 cases, we should check the cases image links and see if they have been send
+
 **ToDo**
 * Get number for how many CSGO items in inventory
 * Make into a callable script
@@ -17,6 +21,7 @@ The python script works now. So when we want to send eg 6 cases, we should check
 
 ## Webpage runs the service?
 We should have a process for creating a deal, checking for it and such
+
 **Notes**
 Should be simple
 
